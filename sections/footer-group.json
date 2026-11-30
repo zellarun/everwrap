@@ -28,7 +28,7 @@
       "settings": {
         "color_scheme": "scheme-5",
         "newsletter_enable": true,
-        "newsletter_heading": "<strong>Goodbye, Wrapping Paper. Hello, 15% Off! &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </strong>Make gifting easier, more beautiful, and less wasteful. Join our email list and enjoy 15% off your first order.&nbsp;",
+        "newsletter_heading": "<strong>Goodbye, Wrapping Paper. Hello, 15% Off! </strong>Make gifting easier, more beautiful, and less wasteful. Join our email list and enjoy 15% off your first order.&nbsp;",
         "enable_follow_on_shop": true,
         "show_social": true,
         "enable_country_selector": false,
