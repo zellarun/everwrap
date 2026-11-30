@@ -402,10 +402,10 @@
       "settings": {
         "enable": true,
         "delay": 12,
-        "days_until_show_again": 14,
-        "heading": "A little more joy in your inbox",
-        "text": "<p>Get first access to new wraps, gifting ideas, and occasional offers.</p>",
-        "success_message": "Welcome to the wrap revolution.",
+        "days_until_show_again": 2,
+        "heading": "<strong>Goodbye, Wrapping Paper. Hello, 15% Off!</strong>&nbsp;",
+        "text": "<p>Make gifting easier, more beautiful, and less wasteful. Join our email list and enjoy 15% off your first order.</p>",
+        "success_message": "Welcome to the Wrap Revolution! Your first order just got 15% sweeter. YOUR EXCLUSIVE DISCOUNT CODE: WELCOME15",
         "color_scheme": "scheme-1"
       }
     }
