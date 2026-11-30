@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "name": "t:sections.footer.name",
   "type": "footer",
@@ -13,11 +22,13 @@
           }
         }
       },
-      "block_order": ["link_list"],
+      "block_order": [
+        "link_list"
+      ],
       "settings": {
         "color_scheme": "scheme-5",
         "newsletter_enable": true,
-        "newsletter_heading": "Thoughtful gifting, delivered",
+        "newsletter_heading": "<strong>Goodbye, Wrapping Paper. Hello, 15% Off! &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </strong>Make gifting easier, more beautiful, and less wasteful. Join our email list and enjoy 15% off your first order.&nbsp;",
         "enable_follow_on_shop": true,
         "show_social": true,
         "enable_country_selector": false,
@@ -30,5 +41,7 @@
       }
     }
   },
-  "order": ["footer"]
+  "order": [
+    "footer"
+  ]
 }
